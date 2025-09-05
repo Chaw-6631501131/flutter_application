@@ -1,23 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application/week04/basic.dart';
 
 void main(){
-  runApp(MaterialApp(
-    home: Scaffold(
-      appBar: AppBar(
-      title: Text('My first app', style: TextStyle
-      (color: Colors.white)),
-      backgroundColor: Color.fromARGB(255, 255, 0, 255),
-      ),
-      body: Center(
-        child: Text(
-          'Hello World',
-          style: TextStyle(fontSize: 22, color: Colors.pink[700]),
-        ),
-      ),
-      floatingActionButton: FloatingActionButton(
-        onPressed : null, 
-        backgroundColor: Color.fromARGB(255, 255, 0, 255),
-        child: Icon(Icons.add, color: Colors.white,)),
-    ),
-  ));
+  runApp(MaterialApp(home: Basic())
+  );
 }
