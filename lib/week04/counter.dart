@@ -9,7 +9,7 @@ class Counter extends StatefulWidget {
 
 class _CounterState extends State<Counter> {
   //state variable
-  String message = 'Hello friends';
+  int count = 0;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -20,7 +20,7 @@ class _CounterState extends State<Counter> {
       ),
       body: Center(
         child: Text(
-          message ,
+          'Counter = $count',
           style: TextStyle(fontSize: 22, color: const Color.fromARGB(255, 179, 106, 135)),
         ),
       ),
@@ -28,11 +28,7 @@ class _CounterState extends State<Counter> {
         onPressed : () {
           //debugPrint('test');
           setState(() {
-            if(message == 'Hello friends'){
-              message = 'Hello me';
-            }else {
-              message = 'Hello friends';
-            }
+            count ++;
           });
         }, 
         backgroundColor: Color.fromARGB(255, 255, 0, 255),
